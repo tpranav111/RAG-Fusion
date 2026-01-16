@@ -1,0 +1,6 @@
+faiss-cpu
+numpy
+sentence-transformers
+torch
+tqdm
+transformers
